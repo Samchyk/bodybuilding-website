@@ -58,7 +58,7 @@ export default function RootLayout({
       lang="hu"
       className={`dark ${geistSans.variable} ${geistMono.variable} ${oswald.variable} bg-background`}
     >
-      <body className="font-sans antialiased">
+      <body className="font-sans antialiased" suppressHydrationWarning>
         <SiteHeader />
         {children}
         <SiteFooter />
