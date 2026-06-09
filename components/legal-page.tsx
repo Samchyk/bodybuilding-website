@@ -5,13 +5,11 @@ export type LegalBlock = { heading: string; paragraphs: string[]; list?: string[
 export function LegalPage({
   label,
   title,
-  updated,
   intro,
   blocks,
 }: {
   label: string
   title: string
-  updated: string
   intro: string
   blocks: LegalBlock[]
 }) {
@@ -25,9 +23,6 @@ export function LegalPage({
               {title}
             </h1>
             <p className="mt-7 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">{intro}</p>
-            <p className="mt-6 font-mono text-xs uppercase tracking-[0.2em] text-steel">
-              Utolsó frissítés: {updated}
-            </p>
           </Reveal>
         </div>
       </header>

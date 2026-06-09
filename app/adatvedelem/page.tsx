@@ -13,7 +13,6 @@ export default function AdatvedelemPage() {
     <LegalPage
       label="Jogi információ"
       title="Adatvédelmi tájékoztató"
-      updated="2026. június"
       intro="Ez a tájékoztató bemutatja, hogyan kezeljük a weboldal látogatóinak adatait. A tartalom általános, mintajellegű szöveg, amelyet a tényleges üzemeltetéshez érdemes jogi szakértővel pontosítani."
       blocks={[
         {

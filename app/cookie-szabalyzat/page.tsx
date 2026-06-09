@@ -13,7 +13,6 @@ export default function CookieSzabalyzatPage() {
     <LegalPage
       label="Jogi információ"
       title="Cookie szabályzat"
-      updated="2026. június"
       intro="Ez a szabályzat bemutatja, milyen sütiket (cookie-kat) használ a weboldal, és hogyan kezelheted a velük kapcsolatos beállításaidat. A tartalom általános, mintajellegű tájékoztatás."
       blocks={[
         {
